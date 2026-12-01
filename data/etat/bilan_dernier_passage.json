@@ -1,39 +1,39 @@
 {
-  "run_utc": "2026-11-30T07:05:13.349099+00:00",
-  "fichier": "data/offres/offres_2026-11-30.json",
-  "offres_ecrites": 13,
+  "run_utc": "2026-12-01T08:00:34.789866+00:00",
+  "fichier": "data/offres/offres_2026-12-01.json",
+  "offres_ecrites": 21,
   "sources_en_echec": [
     "france_travail"
   ],
   "sources_a_alerter": [
     "france_travail"
   ],
-  "pre_tri_exclues": 27,
-  "ecartees_titre": 369,
+  "pre_tri_exclues": 71,
+  "ecartees_titre": 887,
   "sources": {
     "indeed": {
       "requetes": 250,
       "erreurs": 0,
-      "offres": 83,
+      "offres": 743,
       "echec_total": false,
       "note": "",
       "titres_examines": 0,
       "titres_retenus": 0,
-      "ecartees_titre": 25,
-      "plafonds": 0,
-      "plafond_detail": ""
+      "ecartees_titre": 228,
+      "plafonds": 17,
+      "plafond_detail": "'Directrice produit' (Paris) : 20 résultats"
     },
     "linkedin": {
       "requetes": 250,
       "erreurs": 0,
-      "offres": 2001,
+      "offres": 2569,
       "echec_total": false,
       "note": "",
       "titres_examines": 0,
       "titres_retenus": 0,
-      "ecartees_titre": 304,
-      "plafonds": 49,
-      "plafond_detail": "'Collection Director' (Paris) : 20 résultats"
+      "ecartees_titre": 524,
+      "plafonds": 95,
+      "plafond_detail": "'Directrice de collection' (Paris) : 20 résultats"
     },
     "france_travail": {
       "requetes": 1,
@@ -50,35 +50,35 @@
     "wttj": {
       "requetes": 125,
       "erreurs": 0,
-      "offres": 493,
+      "offres": 769,
       "echec_total": false,
       "note": "",
       "titres_examines": 0,
       "titres_retenus": 0,
       "ecartees_titre": 0,
-      "plafonds": 1,
-      "plafond_detail": "'Product Development Manager' : 50 résultats"
+      "plafonds": 2,
+      "plafond_detail": "'Responsable développement produit' : 50 résultats"
     },
     "hellowork": {
       "requetes": 64,
       "erreurs": 0,
-      "offres": 630,
+      "offres": 618,
       "echec_total": false,
       "note": "",
       "titres_examines": 0,
       "titres_retenus": 0,
-      "ecartees_titre": 19,
+      "ecartees_titre": 26,
       "plafonds": 0,
       "plafond_detail": ""
     },
     "fashionjobs": {
       "requetes": 125,
       "erreurs": 0,
-      "offres": 2046,
+      "offres": 2155,
       "echec_total": false,
       "note": "",
-      "titres_examines": 525,
-      "titres_retenus": 16,
+      "titres_examines": 535,
+      "titres_retenus": 18,
       "ecartees_titre": 0,
       "plafonds": 0,
       "plafond_detail": ""
@@ -86,10 +86,10 @@
     "bof": {
       "requetes": 61,
       "erreurs": 0,
-      "offres": 1166,
+      "offres": 1172,
       "echec_total": false,
       "note": "",
-      "titres_examines": 505,
+      "titres_examines": 503,
       "titres_retenus": 76,
       "ecartees_titre": 0,
       "plafonds": 0,
@@ -101,31 +101,31 @@
       "offres": 26,
       "echec_total": false,
       "note": "",
-      "titres_examines": 25,
+      "titres_examines": 22,
       "titres_retenus": 0,
       "ecartees_titre": 0,
       "plafonds": 0,
       "plafond_detail": ""
     },
     "profilculture": {
-      "requetes": 3,
+      "requetes": 5,
       "erreurs": 0,
-      "offres": 90,
+      "offres": 150,
       "echec_total": false,
       "note": "",
-      "titres_examines": 0,
+      "titres_examines": 16,
       "titres_retenus": 0,
       "ecartees_titre": 0,
       "plafonds": 0,
       "plafond_detail": ""
     },
     "sportyjob": {
-      "requetes": 2,
+      "requetes": 7,
       "erreurs": 0,
-      "offres": 20,
+      "offres": 70,
       "echec_total": false,
       "note": "",
-      "titres_examines": 1,
+      "titres_examines": 52,
       "titres_retenus": 0,
       "ecartees_titre": 0,
       "plafonds": 0,
@@ -134,10 +134,10 @@
     "michaelpage": {
       "requetes": 21,
       "erreurs": 0,
-      "offres": 76,
+      "offres": 75,
       "echec_total": false,
       "note": "",
-      "titres_examines": 76,
+      "titres_examines": 75,
       "titres_retenus": 16,
       "ecartees_titre": 0,
       "plafonds": 0,
@@ -170,11 +170,11 @@
     "ifyoucould": {
       "requetes": 1,
       "erreurs": 0,
-      "offres": 62,
+      "offres": 54,
       "echec_total": false,
       "note": "",
-      "titres_examines": 62,
-      "titres_retenus": 2,
+      "titres_examines": 54,
+      "titres_retenus": 1,
       "ecartees_titre": 0,
       "plafonds": 0,
       "plafond_detail": ""
@@ -185,7 +185,7 @@
       "offres": 80,
       "echec_total": false,
       "note": "",
-      "titres_examines": 75,
+      "titres_examines": 76,
       "titres_retenus": 8,
       "ecartees_titre": 0,
       "plafonds": 0,
@@ -194,32 +194,44 @@
     "dribbble": {
       "requetes": 1,
       "erreurs": 0,
-      "offres": 42,
+      "offres": 44,
       "echec_total": false,
       "note": "",
-      "titres_examines": 1,
-      "titres_retenus": 0,
+      "titres_examines": 3,
+      "titres_retenus": 1,
       "ecartees_titre": 0,
       "plafonds": 0,
       "plafond_detail": ""
     }
   },
   "verification_en_ligne": {
-    "fichier": "data/offres/offres_2026-11-30.json",
-    "verifiees": 13,
-    "actives": 11,
+    "fichier": "data/offres/offres_2026-12-01.json",
+    "verifiees": 21,
+    "actives": 13,
     "fermees_retirees": 0,
-    "non_verifiables_conservees": 2,
+    "non_verifiables_conservees": 8,
     "par_site": {
+      "bof": {
+        "inconnu": 2
+      },
+      "creativeboom": {
+        "active": 1
+      },
+      "fashionjobs": {
+        "active": 1
+      },
       "hellowork": {
         "active": 1
       },
       "indeed": {
-        "inconnu": 1
+        "inconnu": 2
       },
       "linkedin": {
-        "active": 10,
-        "inconnu": 1
+        "inconnu": 4,
+        "active": 9
+      },
+      "welcome_to_the_jungle": {
+        "active": 1
       }
     }
   }
