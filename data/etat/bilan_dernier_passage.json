@@ -1,7 +1,7 @@
 {
-  "run_utc": "2026-12-24T12:56:41.237425+00:00",
-  "fichier": "data/offres/offres_2026-12-24.json",
-  "offres_ecrites": 15,
+  "run_utc": "2026-12-25T12:49:06.588502+00:00",
+  "fichier": "data/offres/offres_2026-12-25.json",
+  "offres_ecrites": 5,
   "sources_en_echec": [
     "france_travail",
     "hellowork"
@@ -10,32 +10,32 @@
     "france_travail",
     "hellowork"
   ],
-  "pre_tri_exclues": 33,
-  "ecartees_titre": 807,
+  "pre_tri_exclues": 35,
+  "ecartees_titre": 588,
   "sources": {
     "indeed": {
       "requetes": 250,
       "erreurs": 0,
-      "offres": 685,
+      "offres": 444,
       "echec_total": false,
       "note": "",
       "titres_examines": 0,
       "titres_retenus": 0,
-      "ecartees_titre": 200,
-      "plafonds": 16,
+      "ecartees_titre": 108,
+      "plafonds": 8,
       "plafond_detail": "'Directrice produit' (Paris) : 20 résultats"
     },
     "linkedin": {
       "requetes": 250,
       "erreurs": 0,
-      "offres": 3232,
+      "offres": 3424,
       "echec_total": false,
       "note": "",
       "titres_examines": 0,
       "titres_retenus": 0,
-      "ecartees_titre": 564,
-      "plafonds": 133,
-      "plafond_detail": "'Directeur de collection' (Paris) : 20 résultats"
+      "ecartees_titre": 460,
+      "plafonds": 125,
+      "plafond_detail": "'Directrice de collection' (Paris) : 20 résultats"
     },
     "france_travail": {
       "requetes": 1,
@@ -52,14 +52,14 @@
     "wttj": {
       "requetes": 125,
       "erreurs": 0,
-      "offres": 528,
+      "offres": 248,
       "echec_total": false,
       "note": "",
       "titres_examines": 0,
       "titres_retenus": 0,
       "ecartees_titre": 0,
-      "plafonds": 1,
-      "plafond_detail": "'Responsable développement produit' : 50 résultats"
+      "plafonds": 0,
+      "plafond_detail": ""
     },
     "hellowork": {
       "requetes": 64,
@@ -76,11 +76,11 @@
     "fashionjobs": {
       "requetes": 125,
       "erreurs": 0,
-      "offres": 2217,
+      "offres": 2140,
       "echec_total": false,
       "note": "",
-      "titres_examines": 656,
-      "titres_retenus": 26,
+      "titres_examines": 633,
+      "titres_retenus": 24,
       "ecartees_titre": 0,
       "plafonds": 0,
       "plafond_detail": ""
@@ -88,11 +88,11 @@
     "bof": {
       "requetes": 61,
       "erreurs": 0,
-      "offres": 1179,
+      "offres": 1178,
       "echec_total": false,
       "note": "",
-      "titres_examines": 487,
-      "titres_retenus": 71,
+      "titres_examines": 485,
+      "titres_retenus": 72,
       "ecartees_titre": 0,
       "plafonds": 0,
       "plafond_detail": ""
@@ -103,7 +103,7 @@
       "offres": 25,
       "echec_total": false,
       "note": "",
-      "titres_examines": 22,
+      "titres_examines": 23,
       "titres_retenus": 0,
       "ecartees_titre": 0,
       "plafonds": 0,
@@ -115,7 +115,7 @@
       "offres": 150,
       "echec_total": false,
       "note": "",
-      "titres_examines": 10,
+      "titres_examines": 7,
       "titres_retenus": 0,
       "ecartees_titre": 0,
       "plafonds": 0,
@@ -127,7 +127,7 @@
       "offres": 20,
       "echec_total": false,
       "note": "",
-      "titres_examines": 7,
+      "titres_examines": 1,
       "titres_retenus": 0,
       "ecartees_titre": 0,
       "plafonds": 0,
@@ -136,10 +136,10 @@
     "michaelpage": {
       "requetes": 22,
       "erreurs": 0,
-      "offres": 72,
+      "offres": 81,
       "echec_total": false,
       "note": "",
-      "titres_examines": 72,
+      "titres_examines": 81,
       "titres_retenus": 17,
       "ecartees_titre": 0,
       "plafonds": 0,
@@ -172,11 +172,11 @@
     "ifyoucould": {
       "requetes": 1,
       "erreurs": 0,
-      "offres": 71,
+      "offres": 65,
       "echec_total": false,
       "note": "",
-      "titres_examines": 71,
-      "titres_retenus": 9,
+      "titres_examines": 65,
+      "titres_retenus": 8,
       "ecartees_titre": 0,
       "plafonds": 0,
       "plafond_detail": ""
@@ -207,24 +207,23 @@
     }
   },
   "verification_en_ligne": {
-    "fichier": "data/offres/offres_2026-12-24.json",
-    "verifiees": 15,
-    "actives": 9,
+    "fichier": "data/offres/offres_2026-12-25.json",
+    "verifiees": 5,
+    "actives": 2,
     "fermees_retirees": 0,
-    "non_verifiables_conservees": 6,
+    "non_verifiables_conservees": 3,
     "par_site": {
       "bof": {
         "inconnu": 1
       },
-      "fashionjobs": {
-        "active": 1
-      },
       "indeed": {
-        "inconnu": 2
+        "inconnu": 1
       },
       "linkedin": {
-        "inconnu": 3,
-        "active": 8
+        "active": 2
+      },
+      "michaelpage": {
+        "inconnu": 1
       }
     }
   }
