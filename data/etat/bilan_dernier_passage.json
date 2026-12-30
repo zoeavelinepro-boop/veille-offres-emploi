@@ -1,7 +1,7 @@
 {
-  "run_utc": "2026-12-29T14:12:15.626316+00:00",
-  "fichier": "data/offres/offres_2026-12-29.json",
-  "offres_ecrites": 11,
+  "run_utc": "2026-12-30T13:22:52.073272+00:00",
+  "fichier": "data/offres/offres_2026-12-30.json",
+  "offres_ecrites": 7,
   "sources_en_echec": [
     "france_travail",
     "hellowork"
@@ -10,32 +10,32 @@
     "france_travail",
     "hellowork"
   ],
-  "pre_tri_exclues": 45,
-  "ecartees_titre": 628,
+  "pre_tri_exclues": 51,
+  "ecartees_titre": 530,
   "sources": {
     "indeed": {
       "requetes": 250,
       "erreurs": 0,
-      "offres": 489,
+      "offres": 539,
       "echec_total": false,
       "note": "",
       "titres_examines": 0,
       "titres_retenus": 0,
-      "ecartees_titre": 150,
-      "plafonds": 14,
+      "ecartees_titre": 141,
+      "plafonds": 13,
       "plafond_detail": "'Directrice produit' (Paris) : 20 résultats"
     },
     "linkedin": {
       "requetes": 250,
       "erreurs": 0,
-      "offres": 3154,
+      "offres": 1934,
       "echec_total": false,
       "note": "",
       "titres_examines": 0,
       "titres_retenus": 0,
-      "ecartees_titre": 448,
-      "plafonds": 112,
-      "plafond_detail": "'Directrice de collection' (Paris) : 20 résultats"
+      "ecartees_titre": 374,
+      "plafonds": 60,
+      "plafond_detail": "'Directeur de collection' (Paris) : 20 résultats"
     },
     "france_travail": {
       "requetes": 1,
@@ -52,7 +52,7 @@
     "wttj": {
       "requetes": 125,
       "erreurs": 0,
-      "offres": 276,
+      "offres": 209,
       "echec_total": false,
       "note": "",
       "titres_examines": 0,
@@ -76,11 +76,11 @@
     "fashionjobs": {
       "requetes": 125,
       "erreurs": 0,
-      "offres": 2079,
+      "offres": 2061,
       "echec_total": false,
       "note": "",
-      "titres_examines": 623,
-      "titres_retenus": 27,
+      "titres_examines": 618,
+      "titres_retenus": 26,
       "ecartees_titre": 0,
       "plafonds": 0,
       "plafond_detail": ""
@@ -88,11 +88,11 @@
     "bof": {
       "requetes": 61,
       "erreurs": 0,
-      "offres": 1178,
+      "offres": 1173,
       "echec_total": false,
       "note": "",
-      "titres_examines": 477,
-      "titres_retenus": 72,
+      "titres_examines": 481,
+      "titres_retenus": 73,
       "ecartees_titre": 0,
       "plafonds": 0,
       "plafond_detail": ""
@@ -103,7 +103,7 @@
       "offres": 27,
       "echec_total": false,
       "note": "",
-      "titres_examines": 25,
+      "titres_examines": 23,
       "titres_retenus": 0,
       "ecartees_titre": 0,
       "plafonds": 0,
@@ -115,7 +115,7 @@
       "offres": 150,
       "echec_total": false,
       "note": "",
-      "titres_examines": 9,
+      "titres_examines": 7,
       "titres_retenus": 0,
       "ecartees_titre": 0,
       "plafonds": 0,
@@ -127,7 +127,7 @@
       "offres": 20,
       "echec_total": false,
       "note": "",
-      "titres_examines": 1,
+      "titres_examines": 2,
       "titres_retenus": 0,
       "ecartees_titre": 0,
       "plafonds": 0,
@@ -196,10 +196,10 @@
     "dribbble": {
       "requetes": 1,
       "erreurs": 0,
-      "offres": 38,
+      "offres": 37,
       "echec_total": false,
       "note": "",
-      "titres_examines": 2,
+      "titres_examines": 0,
       "titres_retenus": 0,
       "ecartees_titre": 0,
       "plafonds": 0,
@@ -207,17 +207,20 @@
     }
   },
   "verification_en_ligne": {
-    "fichier": "data/offres/offres_2026-12-29.json",
-    "verifiees": 11,
-    "actives": 6,
+    "fichier": "data/offres/offres_2026-12-30.json",
+    "verifiees": 7,
+    "actives": 3,
     "fermees_retirees": 0,
-    "non_verifiables_conservees": 5,
+    "non_verifiables_conservees": 4,
     "par_site": {
       "bof": {
-        "inconnu": 5
+        "inconnu": 1
+      },
+      "indeed": {
+        "inconnu": 3
       },
       "linkedin": {
-        "active": 5
+        "active": 2
       },
       "welcome_to_the_jungle": {
         "active": 1
