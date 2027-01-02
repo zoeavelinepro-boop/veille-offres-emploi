@@ -1,7 +1,7 @@
 {
-  "run_utc": "2027-01-01T14:09:25.434797+00:00",
-  "fichier": "data/offres/offres_2027-01-01.json",
-  "offres_ecrites": 9,
+  "run_utc": "2027-01-02T12:47:36.029847+00:00",
+  "fichier": "data/offres/offres_2027-01-02.json",
+  "offres_ecrites": 5,
   "sources_en_echec": [
     "france_travail",
     "hellowork"
@@ -10,32 +10,32 @@
     "france_travail",
     "hellowork"
   ],
-  "pre_tri_exclues": 17,
-  "ecartees_titre": 322,
+  "pre_tri_exclues": 13,
+  "ecartees_titre": 232,
   "sources": {
     "indeed": {
       "requetes": 250,
       "erreurs": 0,
-      "offres": 291,
+      "offres": 89,
       "echec_total": false,
       "note": "",
       "titres_examines": 0,
       "titres_retenus": 0,
-      "ecartees_titre": 92,
-      "plafonds": 4,
-      "plafond_detail": "'Directrice produit' (Paris) : 20 résultats"
+      "ecartees_titre": 31,
+      "plafonds": 0,
+      "plafond_detail": ""
     },
     "linkedin": {
       "requetes": 250,
       "erreurs": 0,
-      "offres": 832,
+      "offres": 810,
       "echec_total": false,
       "note": "",
       "titres_examines": 0,
       "titres_retenus": 0,
-      "ecartees_titre": 213,
-      "plafonds": 15,
-      "plafond_detail": "'Directrice produit' (Paris) : 20 résultats"
+      "ecartees_titre": 183,
+      "plafonds": 12,
+      "plafond_detail": "'Head of Product' (Paris) : 20 résultats"
     },
     "france_travail": {
       "requetes": 1,
@@ -52,7 +52,7 @@
     "wttj": {
       "requetes": 125,
       "erreurs": 0,
-      "offres": 127,
+      "offres": 75,
       "echec_total": false,
       "note": "",
       "titres_examines": 0,
@@ -76,11 +76,11 @@
     "fashionjobs": {
       "requetes": 125,
       "erreurs": 0,
-      "offres": 2035,
+      "offres": 1971,
       "echec_total": false,
       "note": "",
-      "titres_examines": 619,
-      "titres_retenus": 24,
+      "titres_examines": 607,
+      "titres_retenus": 23,
       "ecartees_titre": 0,
       "plafonds": 0,
       "plafond_detail": ""
@@ -91,7 +91,7 @@
       "offres": 1172,
       "echec_total": false,
       "note": "",
-      "titres_examines": 481,
+      "titres_examines": 480,
       "titres_retenus": 72,
       "ecartees_titre": 0,
       "plafonds": 0,
@@ -110,24 +110,24 @@
       "plafond_detail": ""
     },
     "profilculture": {
-      "requetes": 3,
+      "requetes": 2,
       "erreurs": 0,
-      "offres": 90,
+      "offres": 60,
       "echec_total": false,
       "note": "",
-      "titres_examines": 1,
+      "titres_examines": 0,
       "titres_retenus": 0,
       "ecartees_titre": 0,
       "plafonds": 0,
       "plafond_detail": ""
     },
     "sportyjob": {
-      "requetes": 2,
+      "requetes": 1,
       "erreurs": 0,
-      "offres": 20,
+      "offres": 10,
       "echec_total": false,
       "note": "",
-      "titres_examines": 1,
+      "titres_examines": 0,
       "titres_retenus": 0,
       "ecartees_titre": 0,
       "plafonds": 0,
@@ -136,10 +136,10 @@
     "michaelpage": {
       "requetes": 22,
       "erreurs": 0,
-      "offres": 72,
+      "offres": 81,
       "echec_total": false,
       "note": "",
-      "titres_examines": 72,
+      "titres_examines": 81,
       "titres_retenus": 12,
       "ecartees_titre": 0,
       "plafonds": 0,
@@ -176,7 +176,7 @@
       "echec_total": false,
       "note": "",
       "titres_examines": 58,
-      "titres_retenus": 8,
+      "titres_retenus": 9,
       "ecartees_titre": 0,
       "plafonds": 0,
       "plafond_detail": ""
@@ -188,7 +188,7 @@
       "echec_total": false,
       "note": "",
       "titres_examines": 92,
-      "titres_retenus": 24,
+      "titres_retenus": 23,
       "ecartees_titre": 0,
       "plafonds": 0,
       "plafond_detail": ""
@@ -207,15 +207,20 @@
     }
   },
   "verification_en_ligne": {
-    "fichier": "data/offres/offres_2027-01-01.json",
-    "verifiees": 9,
-    "actives": 3,
+    "fichier": "data/offres/offres_2027-01-02.json",
+    "verifiees": 5,
+    "actives": 2,
     "fermees_retirees": 0,
-    "non_verifiables_conservees": 6,
+    "non_verifiables_conservees": 3,
     "par_site": {
+      "bof": {
+        "inconnu": 1
+      },
+      "ifyoucould": {
+        "active": 1
+      },
       "linkedin": {
-        "inconnu": 6,
-        "active": 2
+        "inconnu": 2
       },
       "welcome_to_the_jungle": {
         "active": 1
